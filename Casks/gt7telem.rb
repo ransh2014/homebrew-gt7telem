@@ -1,6 +1,6 @@
 cask "gt7telem" do
-  version "1.6.0"
-  sha256 "41e3768938c2b61f09b230addcb84af12a3a7dfb5be4cc62951a29158f60e338"
+  version "1.6.1"
+  sha256 "8201fedd6a2ca250ec6ac0a76e10a97cc997b0d389502fa27baef24251cf15fb"
 
   url "https://github.com/ransh2014/gt7telemtrace/releases/download/v#{version}/gt7telem-macos.zip"
   name "TRACE"
